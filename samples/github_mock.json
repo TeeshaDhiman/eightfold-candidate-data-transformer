@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Jonathan Doe",
+    "bio": "SWE at TechCorp. Love Python and JS.",
+    "repos": [{"name": "react-clone"}, {"name": "python-scraper"}],
+    "languages": ["JavaScript", "Python", "TypeScript"],
+    "profileUrl": "https://github.com/johndoe",
+    "email": "john.doe@example.com"
+  }
+]

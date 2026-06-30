@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eightfold Candidate Data Transformer</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="glass-panel">
+            <h1>Candidate Data Transformer</h1>
+            <p>Multi-source ingestion, normalization, and configurable projection</p>
+        </header>
+
+        <main class="grid-layout">
+            <!-- INPUT SOURCES -->
+            <section class="panel sources-panel glass-panel">
+                <h2>1. Input Sources</h2>
+                <div class="tabs">
+                    <button class="tab-btn active" data-target="csv">Recruiter CSV</button>
+                    <button class="tab-btn" data-target="ats">ATS JSON</button>
+                    <button class="tab-btn" data-target="github">GitHub Mock</button>
+                    <button class="tab-btn" data-target="notes">Notes txt</button>
+                </div>
+                
+                <div class="tab-content active" id="csv">
+                    <textarea id="input-csv" spellcheck="false"></textarea>
+                </div>
+                <div class="tab-content" id="ats">
+                    <textarea id="input-ats" spellcheck="false"></textarea>
+                </div>
+                <div class="tab-content" id="github">
+                    <textarea id="input-github" spellcheck="false"></textarea>
+                </div>
+                <div class="tab-content" id="notes">
+                    <textarea id="input-notes" spellcheck="false"></textarea>
+                </div>
+            </section>
+
+            <!-- CONFIGURATION -->
+            <section class="panel config-panel glass-panel">
+                <h2>2. Projection Config</h2>
+                <p class="subtitle">Edit runtime configuration to reshape output</p>
+                <textarea id="input-config" spellcheck="false"></textarea>
+                <button id="run-btn" class="primary-btn">Run Pipeline ➔</button>
+            </section>
+
+            <!-- PIPELINE VISUALIZER -->
+            <section class="panel visualizer-panel glass-panel">
+                <h2>3. Pipeline Status</h2>
+                <div class="stepper">
+                    <div class="step" id="step-ingest">
+                        <div class="circle">1</div>
+                        <span>Ingest & Parse</span>
+                    </div>
+                    <div class="line"></div>
+                    <div class="step" id="step-normalize">
+                        <div class="circle">2</div>
+                        <span>Normalize</span>
+                    </div>
+                    <div class="line"></div>
+                    <div class="step" id="step-merge">
+                        <div class="circle">3</div>
+                        <span>Entity Resolution</span>
+                    </div>
+                    <div class="line"></div>
+                    <div class="step" id="step-project">
+                        <div class="circle">4</div>
+                        <span>Project Output</span>
+                    </div>
+                </div>
+                <div id="pipeline-logs" class="logs-container">
+                    > Pipeline idle...
+                </div>
+            </section>
+
+            <!-- FINAL OUTPUT -->
+            <section class="panel output-panel glass-panel">
+                <h2>4. Final JSON Output</h2>
+                <div class="output-wrapper">
+                    <pre id="output-json"></pre>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="pipeline.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

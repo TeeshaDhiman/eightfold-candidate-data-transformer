@@ -1,0 +1,22 @@
+[
+  {
+    "firstName": "Jonathan",
+    "lastName": "Doe",
+    "primaryEmail": "john.doe@example.com",
+    "cellPhone": "001-555-019-9234",
+    "company": "Tech Corp Inc.",
+    "role": "Senior SWE",
+    "location": "New York, USA",
+    "yearsExperience": 6
+  },
+  {
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "primaryEmail": "jane.smith@dataworks.co.uk",
+    "cellPhone": "442071231234",
+    "company": "DataWorks Ltd",
+    "role": "Lead Data Scientist",
+    "location": "London, UK",
+    "yearsExperience": 4
+  }
+]
